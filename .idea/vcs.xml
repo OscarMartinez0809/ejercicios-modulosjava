@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Ejercicio10_CadenaTexto/Ejercicio10" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Ejercicio1_libro/Ejercicio1_libro" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Ejercicio2_Producto/Ejercicio2" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Ejercicio3_Rectangulo/Ejercicio3" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Ejercicio4_Cuenta/Ejercicio4" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Ejercicio5_Automovil/Ejercicio5" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Ejercicio6_Empleado/Ejercicio6" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Ejercicio6_Empleado/Ejercicio7" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Ejercicio7_Tarea/Ejercicio7" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Ejercicio8_Temperatura/Ejercicio8" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Ejercicio9_Vuelo/Ejercicio9" vcs="Git" />
+  </component>
+</project>

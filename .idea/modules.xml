@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Ejercicio10_CadenaTexto/Ejercicio10_CadenaTexto.iml" filepath="$PROJECT_DIR$/Ejercicio10_CadenaTexto/Ejercicio10_CadenaTexto.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Ejercicio1_libro/Ejercicio1_libro.iml" filepath="$PROJECT_DIR$/Ejercicio1_libro/Ejercicio1_libro.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Ejercicio2_Producto/Ejercicio2_Producto.iml" filepath="$PROJECT_DIR$/Ejercicio2_Producto/Ejercicio2_Producto.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Ejercicio3_Rectangulo/Ejercicio3_Rectangulo.iml" filepath="$PROJECT_DIR$/Ejercicio3_Rectangulo/Ejercicio3_Rectangulo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Ejercicio4_Cuenta/Ejercicio4_Cuenta.iml" filepath="$PROJECT_DIR$/Ejercicio4_Cuenta/Ejercicio4_Cuenta.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Ejercicio5_Automovil/Ejercicio5_Automovil.iml" filepath="$PROJECT_DIR$/Ejercicio5_Automovil/Ejercicio5_Automovil.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Ejercicio6_Empleado/Ejercicio6/Ejercicio6.iml" filepath="$PROJECT_DIR$/Ejercicio6_Empleado/Ejercicio6/Ejercicio6.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Ejercicio6_Empleado/Ejercicio7/Ejercicio7.iml" filepath="$PROJECT_DIR$/Ejercicio6_Empleado/Ejercicio7/Ejercicio7.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Ejercicio7_Tarea/Ejercicio7_Tarea.iml" filepath="$PROJECT_DIR$/Ejercicio7_Tarea/Ejercicio7_Tarea.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Ejercicio8_Temperatura/Ejercicio8_Temperatura.iml" filepath="$PROJECT_DIR$/Ejercicio8_Temperatura/Ejercicio8_Temperatura.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Ejercicio9_Vuelo/Ejercicio9_Vuelo.iml" filepath="$PROJECT_DIR$/Ejercicio9_Vuelo/Ejercicio9_Vuelo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/ejercicios-modulosjava.iml" filepath="$PROJECT_DIR$/.idea/ejercicios-modulosjava.iml" />
+    </modules>
+  </component>
+</project>
